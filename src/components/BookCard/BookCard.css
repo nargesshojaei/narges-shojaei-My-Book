@@ -1,9 +1,3 @@
-/* ============================================================================
-   BookCard.css
-   Every component keeps its own CSS file, next to its .jsx file.
-   This makes it easy to find and edit styles for one specific component
-   without scrolling through one giant global stylesheet.
-============================================================================ */
 
 .book-card {
   background: #ffffff;
