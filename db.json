@@ -1,0 +1,53 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4.2,
+      "cover": "https://covers.openlibrary.org/b/id/8432047-L.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Tender Is the Night",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4,
+      "cover": "https://covers.openlibrary.org/b/id/8432058-L.jpg"
+    },
+    {
+      "id": 4,
+      "name": "This Side of Paradise",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4.1,
+      "cover": "https://covers.openlibrary.org/b/id/8432062-L.jpg"
+    },
+    {
+      "id": 5,
+      "name": "The Crack-Up",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4.3,
+      "cover": "https://covers.openlibrary.org/b/id/8432064-L.jpg"
+    },
+    {
+      "id": 6,
+      "name": "The Curious Case of Benjamin Button",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4.4,
+      "cover": "https://covers.openlibrary.org/b/id/8432066-L.jpg"
+    },
+    {
+      "id": 7,
+      "name": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "author": "F. Scott Fitzgerald",
+      "rating": 4,
+      "cover": "https://covers.openlibrary.org/b/id/8432068-L.jpg"
+    },
+    {
+      "id": 8,
+      "name": "The Cut-Glass Bowl",
+      "author": "F. Scott Fitzgerald",
+      "rating": 3.9,
+      "cover": "https://covers.openlibrary.org/b/id/8432070-L.jpg"
+    }
+  ]
+}

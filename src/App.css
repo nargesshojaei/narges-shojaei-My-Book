@@ -1,0 +1,34 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.app__title {
+  gap: 5px;
+  display: flex;
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 24px;
+  color: #080092;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.app__subtitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.app__error {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}

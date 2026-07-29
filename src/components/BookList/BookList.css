@@ -1,0 +1,16 @@
+/* ============================================================================
+   BookList.css
+============================================================================ */
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.book-list__message {
+  color: #6b7280;
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 0;
+}
