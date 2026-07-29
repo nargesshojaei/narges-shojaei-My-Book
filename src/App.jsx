@@ -12,9 +12,7 @@ function App() {
   // useReducer gives us [currentState, dispatchFunction]
   const [state, dispatch] = useReducer(bookReducer, initialState);
 
-  // Small local state just to track which book (if any) is being edited.
-  // This does not need the reducer because it's temporary UI state,
-  // not data that came from the server.
+  
   const [editingBook, setEditingBook] = useState(null);
 
   // Load the books once, when the App first appears on screen.
@@ -86,5 +84,7 @@ function App() {
     </div>
   );
 }
+
+
 
 export default App;
