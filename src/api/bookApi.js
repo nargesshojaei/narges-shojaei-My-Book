@@ -1,9 +1,9 @@
 
 import axios from "axios";
 
-// The base address of our fake backend.
-// If you deploy a real backend one day, this is the only line you change.
-const BASE_URL = "http://localhost:3001/books";
+
+const BASE_URL = "https://6a58b8de68601fc330e935b7.mockapi.io/mybook";
+
 
 // GET all books
 export const fetchBooks = async () => {
