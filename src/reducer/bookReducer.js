@@ -31,6 +31,8 @@ export function bookReducer(state, action) {
       // Something went wrong while loading
       return { ...state, isLoading: false, error: action.payload };
 
+
+      
     case ACTIONS.ADD_BOOK:
       // Add the new book (coming from the API response) to the end of the list
       return { ...state, books: [...state.books, action.payload] };
