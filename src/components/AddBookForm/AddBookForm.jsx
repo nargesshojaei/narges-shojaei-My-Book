@@ -6,6 +6,7 @@ import { bookSchema } from "../../schemas/bookSchema";
 import "./AddBookForm.css";
 
 // props:
+
 //  - editingBook: the book currently being edited (or null if adding new)
 //  - onSubmitBook: function to call with the form values when submitted
 //  - onCancelEdit: function to call to cancel editing mode
